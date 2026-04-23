@@ -1,0 +1,208 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10;
+    background-color: lavender;
+    color: #222;
+  }
+  
+  .container {
+    max-width: 500px;
+    height: 700px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 32px;
+    border-radius: 12px;
+  }
+  
+  h1 {
+    width: 190px;
+    height: 40px;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: lightgrey;
+    margin-top: 0;
+    font-size: 2rem;
+  }
+  
+  .intro {
+    font-size: 1rem;
+    margin-bottom: 24px;
+    color: #444;
+  }
+  
+  .mood-section,
+  .action-section,
+  .result-card {
+    margin-bottom: 24px;
+  }
+  
+  .button-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .mood-button,
+  #generate-button {
+    padding: 12px 18px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .mood-button {
+    background-color: #e3e8ee;
+  }
+  
+  .mood-button.selected {
+    background-color: #c8dcff;
+    font-weight: bold;
+  }
+  
+  #generate-button {
+    background-color: #2d6cdf;
+    color: white;
+  }
+  
+  #generate-button:hover {
+    opacity: 0.9;
+  }
+  
+  .result-card {
+    border: 1px solid #d5dbe3;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fafcff;
+  }
+  
+  .hidden {
+    display: none;
+  }
+
+ 
+.tab-content {
+  display: none;
+  padding: 20px;
+  padding-bottom: 80px; 
+}
+
+.tab-bar {
+  position: fixed;
+
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 65px;
+  background: rgba(255, 255, 255, 0.8); 
+  backdrop-filter: blur(10px); 
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-bottom: env(safe-area-inset-bottom); 
+}
+
+/* Individual Tab Buttons */
+.tab-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #8e8e93; 
+  cursor: pointer;
+  flex: 1;
+}
+
+.tab-item.active {
+  color: #007aff; 
+}
+
+.icon { font-size: 20px; margin-bottom: 4px; }
+.label { font-size: 10px; }
+
+
+
+
+
+
+.timer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.timer-circle-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.time-display {
+  position: absolute;
+  font-size: 3rem;
+  font-weight: 300;
+  color: #1c1c1e;
+}
+
+
+/* The Progress Ring Math */
+.progress-ring-bar {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  stroke-dasharray: 880; 
+  stroke-dashoffset: 0;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.presets button {
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  background: #f2f2f7;
+  font-weight: 600;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px;
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  padding: 9px;
+  border-radius: 5px;
+  border: none;
+  background: #f2f2f7;
+  font-weight: 600;
+}
+
+.time-start-btn {
+  display: grid;
+  grid-template-columns: auto;
+  width: 10%;
+  margin-bottom: 20px;
+  border: none
+}
+
+.time-start-btn button {
+  padding: 20px;
+  border-radius: 50px;
+  border: none;
+  background: #f2f2f7;
+  font-weight: 600;
+}
