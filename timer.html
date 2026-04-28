@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus App - Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Study Timer</h1>
+
+    <section class="timer-container">
+      <div class="timer-circle-box">
+        <svg class="progress-ring" width="300" height="300">
+          <circle class="progress-ring-bg" stroke="#e5e5ea" stroke-width="10" fill="transparent" r="140" cx="150" cy="150"/>
+          <circle class="progress-ring-bar" stroke="#007aff" stroke-width="10" stroke-linecap="round" fill="transparent" r="140" cx="150" cy="150"/>
+        </svg>
+        <div class="time-display">25:00</div>
+      </div>
+      
+      <div class="controls">
+        <button class="adj-btn" onclick="adjustTime(60)">+1m</button>
+        <button class="adj-btn" onclick="adjustTime(-60)">-1m</button>
+        <button class="adj-btn" onclick="resetTimer()">Reset</button>
+      </div>
+
+      <div class="controls">
+        <button class="start-stop-btn" onclick="startTimer()">Start</button>
+        <button class="start-stop-btn" onclick="stopTimer()">Stop</button>
+      </div>
+      
+      <div class="presets">
+        <button onclick="setPreset(1500)">📚 Homework</button>
+        <button onclick="setPreset(3000)">🔥 Deep Work</button>
+        <button onclick="setPreset(300)">☕ Break</button>
+        <button onclick="setPreset(900)">🥗 Long Break</button>
+      </div>
+    </section>
+
+    <nav class="tab-bar">
+      <a href="index.html" class="tab-item"><span class="icon">🏠</span><span class="label">Home</span></a>
+      <a href="timer.html" class="tab-item"><span class="icon">⏰</span><span class="label">Timer</span></a>
+      <a href="calendar.html" class="tab-item"><span class="icon">🗓️</span><span class="label">Calendar</span></a>
+      <a href="groups.html" class="tab-item"><span class="icon">👥</span>Study Group</a>
+      <a href="workout.html" class="tab-item"><span class="icon">💪</span><span class="label">Workout</span></a>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
